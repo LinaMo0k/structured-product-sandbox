@@ -1,0 +1,37 @@
+{
+  "saved": "2026-12-03",
+  "stable": {
+    "caps_test_periods": 171,
+    "caps_test_mae_pp": 0.5676810767726451,
+    "caps_test_mean_error_pp": 0.4464954905354034,
+    "caps_all_periods": 339,
+    "cost_c0": 1.6596339210997837,
+    "cost_c_r": 10.463310163770217,
+    "cost_c_vol": -8.213264772184075,
+    "fp_10%_median_net_cap": 0.1602679791389392,
+    "fp_10%_mean_return": 0.0822702516108034,
+    "fp_10%_vintages": 355,
+    "fp_15%_median_net_cap": 0.1180093781557491,
+    "fp_15%_mean_return": 0.0690836658558868,
+    "fp_15%_vintages": 355,
+    "bootstrap_10_return_gap": -0.0339168007701217,
+    "fund_check_median_gap_pp": 0.0564052228743949,
+    "autocall_70_coupon_median": 0.1015685213967349,
+    "autocall_70_called_share": 0.9070422535211268,
+    "autocall_70_loss_share": 0.028169014084507,
+    "autocall_60_coupon_median": 0.0765319414333924,
+    "autocall_60_called_share": 0.9070422535211268,
+    "autocall_60_loss_share": 0.0028169014084507,
+    "financing_1y_term_mean_bp": 42.653954558072535
+  },
+  "live": {
+    "funds_total": 808,
+    "nport_fund_periods": 409,
+    "nport_funds": 73,
+    "buffer_families_scored": 23,
+    "income_funds_scored": 74,
+    "scores_in_range": true,
+    "regime_loss_prob_gap": 0.012277777777777776,
+    "regime_mean_gap": 0.0019480107391914997
+  }
+}

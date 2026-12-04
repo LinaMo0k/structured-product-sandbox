@@ -1,0 +1,54 @@
+{
+  // Structured Product Sandbox: Terminal > Run Task...
+  // Each task activates the conda env and writes a log to logs/.
+  // Set once in ~/.zshrc:  export SEC_CONTACT=you@your-domain.com   (SEC requires it for N-PORT)
+  //                        export WRDS_USERNAME=your_wrds_login        (only for task 1b)
+  "version": "2.0.0",
+  "options": {
+    "shell": { "executable": "/bin/zsh", "args": ["-ilc"] }
+  },
+  "tasks": [
+    {
+      "label": "1. Refresh free data (pull_all --skip-wrds)",
+      "type": "shell",
+      "command": "set -o pipefail; conda activate structured_product && caffeinate -i python pull_all.py --skip-wrds 2>&1 | tee logs/pull_$(date +%F).log; echo \"EXIT $?\" >> logs/pull_$(date +%F).log",
+      "problemMatcher": []
+    },
+    {
+      "label": "1b. Refresh all data incl. WRDS (needs Duo approval)",
+      "type": "shell",
+      "command": "set -o pipefail; conda activate structured_product && caffeinate -i python pull_all.py 2>&1 | tee logs/pull_$(date +%F).log; echo \"EXIT $?\" >> logs/pull_$(date +%F).log",
+      "problemMatcher": []
+    },
+    {
+      "label": "2. Run engine (all 9 steps) + tests",
+      "type": "shell",
+      "command": "set -o pipefail; conda activate structured_product && python engine/run_all.py --tests 2>&1 | tee logs/engine_$(date +%F).log; echo \"EXIT $?\" >> logs/engine_$(date +%F).log",
+      "problemMatcher": []
+    },
+    {
+      "label": "3. Refresh free data, then run engine + tests",
+      "dependsOn": ["1. Refresh free data (pull_all --skip-wrds)", "2. Run engine (all 9 steps) + tests"],
+      "dependsOrder": "sequence",
+      "problemMatcher": []
+    },
+    {
+      "label": "5. Structures only (step 9)",
+      "type": "shell",
+      "command": "set -o pipefail; conda activate structured_product && python engine/run_all.py structures --tests 2>&1 | tee logs/structures_$(date +%F).log; echo \"EXIT $?\" >> logs/structures_$(date +%F).log",
+      "problemMatcher": []
+    },
+    {
+      "label": "6. Teardown: fund data incl. WRDS (Duo) + SEC N-PORT, then engine + tests",
+      "type": "shell",
+      "command": "set -o pipefail; conda activate structured_product && (caffeinate -i python pull_all.py --only 4 && python engine/run_all.py --tests) 2>&1 | tee logs/teardown_$(date +%F).log; echo \"EXIT $?\" >> logs/teardown_$(date +%F).log",
+      "problemMatcher": []
+    },
+    {
+      "label": "4. Tests only",
+      "type": "shell",
+      "command": "conda activate structured_product && python tests/run_tests.py",
+      "problemMatcher": []
+    }
+  ]
+}

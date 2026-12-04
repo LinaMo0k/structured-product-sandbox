@@ -1,0 +1,14 @@
+# Data is rebuilt by pull_all.py. Never commit it: OptionMetrics and CRSP are licensed (WRDS).
+data/
+*.duckdb
+*.duckdb.wal
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+logs/
+_backup_*/
+# Results hold values derived from OptionMetrics and CRSP (licensed): rebuilt by engine/run_all.py
+results/
+# Hand-off archives and superseded test baselines
+*.zip
+tests/baseline_2026-*.json

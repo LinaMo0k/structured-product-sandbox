@@ -1,5 +1,5 @@
 """
-Equity financing spread measured against SOFR (sponsor request, Oct 2026).
+Equity financing spread measured against SOFR.
 
 Spread = SPX box-spread implied rate  -  overnight funding benchmark, same date.
 Benchmark: SOFR from 2 Apr 2018; before that EFFR (from Jul 2000) and the effective fed

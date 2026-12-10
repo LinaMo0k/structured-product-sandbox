@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Box-spread financing proxy: monthly series and chart (slide 5 of the Oct-15 update).
+Box-spread financing proxy: monthly series and chart.
 
 Input  (produced by pull_all.py):
     data/5_financing/spx_box_implied_financing.parquet   SPX box-implied rate per (date, expiry)

@@ -1,5 +1,5 @@
 """
-First product (sponsor guidance, Oct 2026): annual S&P 500 buffers at 10% and 15%.
+First product: annual S&P 500 buffers at 10% and 15%.
 
 For every monthly vintage from 1996 to Aug 2025 (first trading day of each month):
   1. Terms   - gross cap that the option surface supports, funded by the forgone

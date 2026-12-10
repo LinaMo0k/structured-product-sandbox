@@ -1,5 +1,5 @@
 """
-Competitive teardown (sponsor priority, Oct 2026): score every live buffer and derivative-income
+Competitive teardown: score every live buffer and derivative-income
 ETF on the outcome it delivered per unit of cost, against its own peers.
 
 Reads only canonical tables (engine/canonical.py) and the outputs of earlier steps

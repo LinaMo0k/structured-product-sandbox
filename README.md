@@ -1,7 +1,5 @@
 # The Structured Product Sandbox
 
-Wedbush Funds × Columbia Industry Projects, Fall 2026 · **Version 1.0, 3 December 2026** (final hand-off)
-
 An engine that prices defined-outcome and autocallable structures off the listed option market, shows their outcome ranges across market regimes, breaks out what investors pay for them, and scores every competing fund on outcome delivered per unit of cost. The method and results are written up in the methodology paper.
 
 Everything runs from this one folder: `pull_all.py` builds the data, `engine/run_all.py` runs every analysis step, `tests/run_tests.py` checks the results.

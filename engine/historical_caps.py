@@ -1,5 +1,5 @@
 """
-Rebuild historical caps (sponsor priority, Oct 2026). Two independent routes:
+Rebuild historical caps. Two independent routes:
 
 1. ACTUAL caps from SEC N-PORT. Each filing lists the fund's FLEX legs. For one outcome
    period (one expiry): the purchased put sits at the buffer start, the written put at the

@@ -1,5 +1,5 @@
 """
-Autocallables (sponsor priority 2, Oct 2026): what a standard S&P 500 autocallable note pays,
+Autocallables: what a standard S&P 500 autocallable note pays,
 how it would have turned out, and how the one listed autocallable ETF in the master list compares.
 
 1. Fair coupon. For every monthly start from 1996 to Aug 2025, solve the coupon that makes the

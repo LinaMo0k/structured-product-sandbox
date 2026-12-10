@@ -3,7 +3,7 @@ One master list of funds: every ticker that appears in any fund dataset (issuer 
 prices, CRSP NAV, N-PORT), classified into the three fund types and flagged for which data
 we hold. Output: results/fund_master.csv
 
-Fund types (sponsor guidance, Oct 2026: all three, buffers and derivative income first):
+Fund types (all three, buffers and derivative income first):
   1. Buffer / defined outcome   (priority 1)
   2. Derivative income          (priority 1)
   3. Autocallable               (priority 2)

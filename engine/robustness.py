@@ -1,5 +1,5 @@
 """
-Robustness checks for the first-product back-test (Oct 28, version 2).
+Robustness checks for the first-product back-test.
 
 1. Non-overlapping cohorts. Monthly launches overlap (each covers 12 months), so adjacent
    vintages share 11 months of returns. Splitting them by launch month gives 12 cohorts of
